@@ -25,4 +25,4 @@ jobs:
 
     steps:
       - name: Update the tool pins
-        uses: aonyx-ai/rakko-update@9c00196e146c70b2d3193a42a7f3264b0fedc333 # main
+        uses: aonyx-ai/rakko-update@8d82f4fe71653038434c5da74ea9b31eb3d23f9f # main
